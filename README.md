@@ -24,8 +24,8 @@ Sistema de biblioteca con 3 aplicaciones que se comunican por HTTP:
 
 | Dato | Valor |
 |---|---|
-| Servicio Principal (URL publica) | `https://________________.up.railway.app` |
-| Servicio Auxiliar (URL publica) | `https://________________.up.railway.app` |
+| Servicio Principal (URL publica) | https://artistic-wholeness-production-9a5c7955.up.railway.app |
+| Servicio Auxiliar (URL publica) | https://biblioteca-integradora-production-25604040.up.railway.app |
 | Bot de Telegram | [@biblioteca_dulcejanet_bot](https://t.me/biblioteca_dulcejanet_bot) |
 
 ### Credenciales de prueba (Basic Auth)
@@ -116,7 +116,7 @@ Al arrancar por primera vez, el Servicio Principal carga 3 autores y 6 libros de
 
 3. En `bot-telegram/config.properties` poner la URL publica del Servicio Principal:
    ```properties
-   api.url=https://________________.up.railway.app
+   api.url=https://artistic-wholeness-production-9a5c7955.up.railway.app
    bot.username=biblioteca_dulcejanet_bot
    ```
 4. Correr la clase `mx.utez.bot.BotApp` desde el IDE, o en la terminal:
