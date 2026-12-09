@@ -1,0 +1,9 @@
+# Secretos: NUNCA se suben
+token.txt
+credenciales.txt
+.env
+
+target/
+.idea/
+*.iml
+.vscode/

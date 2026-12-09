@@ -1,0 +1,7 @@
+# Copia este archivo como local.properties (NO se sube a GitHub)
+# y pon tus valores para correr en local.
+APP_USER=admin
+APP_PASSWORD=biblioteca2026
+AUXILIAR_URL=http://localhost:8081
+MYSQLUSER=root
+MYSQLPASSWORD=
